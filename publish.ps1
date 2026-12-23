@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     把本地仓库推送到 GitHub，并创建 v1.0.0 Release、上传安装包。
 .DESCRIPTION
