@@ -1,5 +1,4 @@
-# 便携版解压目录与二进制发布包（二进制请上传到 GitHub Releases）
-/代号鸢桌宠-便携版/
+# 二进制压缩包（zip 仅存放在 GitHub Releases 附件）
 *.zip
 *.7z
 *.rar

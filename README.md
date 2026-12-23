@@ -20,7 +20,16 @@
 2. 右键压缩包 → 全部解压缩
 3. 双击解压目录中的 `启动桌宠.exe`，选择角色
 
-### 方式二：一键脚本（PowerShell）
+> 不想下载压缩包也可以直接用仓库里的解压版，见下方方式二。
+
+### 方式二：直接用仓库里的解压版（免解压）
+
+仓库根目录的 [`代号鸢桌宠-便携版/`](./代号鸢桌宠-便携版/) 就是完整的解压版程序：
+
+- 用 Git 克隆：`git clone https://github.com/xuxx2026/DaiHaoyuan.git`，然后双击 `代号鸢桌宠-便携版/启动桌宠.exe`
+- 或在网页进入该目录，下载整个目录（或 `Code → Download ZIP`）后双击 `启动桌宠.exe`
+
+### 方式三：一键脚本（PowerShell）
 
 ```powershell
 .\scripts\install.ps1 -Url "https://github.com/xuxx2026/DaiHaoyuan/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip" -ExpectedSha256 "c9ff76a35b052ce44d0164206de99d35c0e7ed77a67f3de5540d2a7298c7e3a8"
@@ -63,21 +72,20 @@ DaiHaoyuan/
 │   └── DOUBAO-INSTALL.md   # 供豆包工作等 AI 助手执行的安装下载指令
 ├── scripts/
 │   └── install.ps1         # PowerShell 一键下载/校验/解压/启动
-└── (Release 资产) daihaoyuan-pet-win-x64-v1.0.0.zip
-    └── 代号鸢桌宠-便携版/
-        ├── 启动桌宠.exe
-        ├── 使用说明.txt
-        └── data/
-            ├── Shimeji-ee.jar
-            ├── conf/       # actions.xml / behaviors.xml / settings.properties
-            ├── img/        # 角色图片集与各自配置
-            ├── lib/        # JNA 等依赖
-            ├── runtime/    # Eclipse Temurin 8 JRE 及 LICENSE
-            ├── readme.txt
-            └── licence.txt
+└── 代号鸢桌宠-便携版/       # 解压版程序，可直接运行
+    ├── 启动桌宠.exe
+    ├── 使用说明.txt
+    └── data/
+        ├── Shimeji-ee.jar
+        ├── conf/           # actions.xml / behaviors.xml / settings.properties
+        ├── img/            # 角色图片集与各自配置
+        ├── lib/            # JNA 等依赖
+        ├── runtime/        # Eclipse Temurin 8 JRE 及 LICENSE
+        ├── readme.txt
+        └── licence.txt
 ```
 
-> 安装包二进制文件建议只放在 GitHub Releases，不提交进 Git 历史，避免仓库体积膨胀与超出 GitHub 单文件网页上传限制。
+> 压缩包约 48.1 MiB，仅存放在 Releases 附件；仓库根目录直接提供解压版，clone 或下载后即可运行。
 
 ## 常见问题
 
