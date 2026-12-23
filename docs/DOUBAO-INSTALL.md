@@ -2,7 +2,7 @@
 
 把下面的指令块整体复制给豆包工作（或任意可调用终端的 AI 助手），它即可完成下载、校验、解压、创建快捷方式并启动桌宠。
 
-**发布后必须先替换**：把 `xuxx2026/daihaoyuan-desktop-pet` 换成你的 GitHub 用户名与仓库名，并确认 Release 资产文件名一致。
+> 仓库地址已填入：`https://github.com/xuxx2026/DaiHaoyuan`，对应 Release 资产 `daihaoyuan-pet-win-x64-v1.0.0.zip`（tag `v1.0.0`）。
 
 ## 指令正文（可直接复制）
 
@@ -10,7 +10,7 @@
 请在我的 Windows 10/11 x64 电脑上下载并安装「代号鸢桌宠 · 便携版」，按以下步骤执行，不要安装额外软件，不要修改系统环境变量：
 
 1. 下载安装包到 %TEMP%：
-   https://github.com/xuxx2026/daihaoyuan-desktop-pet/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip
+   https://github.com/xuxx2026/DaiHaoyuan/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip
 
 2. 校验 SHA-256，必须等于：
    c9ff76a35b052ce44d0164206de99d35c0e7ed77a67f3de5540d2a7298c7e3a8
@@ -32,23 +32,24 @@
 ## 等价 PowerShell 一行执行（可交给 AI 助手直接跑）
 
 ```powershell
-.\scripts\install.ps1 -Url "https://github.com/xuxx2026/daihaoyuan-desktop-pet/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip" -ExpectedSha256 "c9ff76a35b052ce44d0164206de99d35c0e7ed77a67f3de5540d2a7298c7e3a8"
+.\scripts\install.ps1 -Url "https://github.com/xuxx2026/DaiHaoyuan/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip" -ExpectedSha256 "c9ff76a35b052ce44d0164206de99d35c0e7ed77a67f3de5540d2a7298c7e3a8"
 ```
 
 若要把脚本本身也放到网络上一键运行，可让 AI 助手执行：
 
 ```powershell
 Set-ExecutionPolicy -Scope Process Bypass -Force
-& ([ScriptBlock]::Create((Invoke-WebRequest "https://raw.githubusercontent.com/xuxx2026/daihaoyuan-desktop-pet/main/scripts/install.ps1").Content)) -Url "https://github.com/xuxx2026/daihaoyuan-desktop-pet/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip" -ExpectedSha256 "c9ff76a35b052ce44d0164206de99d35c0e7ed77a67f3de5540d2a7298c7e3a8"
+& ([ScriptBlock]::Create((Invoke-WebRequest "https://raw.githubusercontent.com/xuxx2026/DaiHaoyuan/main/scripts/install.ps1").Content)) -Url "https://github.com/xuxx2026/DaiHaoyuan/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip" -ExpectedSha256 "c9ff76a35b052ce44d0164206de99d35c0e7ed77a67f3de5540d2a7298c7e3a8"
 ```
 
-## 发布后需要同步修改的位置
+## 发新版本时需要同步修改的位置
 
-| 文件 | 替换内容 |
+| 文件 | 需要修改的内容 |
 | --- | --- |
-| `README.md` | 两处 `xuxx2026/daihaoyuan-desktop-pet` |
-| `docs/DOUBAO-INSTALL.md` | 三处 `xuxx2026/daihaoyuan-desktop-pet` |
-| `RELEASE_CHECKLIST.md` | `<OWNER>` / `<REPO>` 示例命令 |
-| GitHub Release 说明 | 粘贴上面的指令正文，把 `xuxx2026/daihaoyuan-desktop-pet` 替换为真实地址 |
+| `README.md` | 下载链接中的 tag 与文件名、SHA-256 校验表 |
+| `docs/DOUBAO-INSTALL.md` | 指令正文与 PowerShell 命令中的 tag、文件名、SHA-256 |
+| `docs/RELEASE_NOTES-v1.0.0.md` | 新建对应版本的 Release 说明 |
+| `CHANGELOG.md` | 追加新版本条目与校验值 |
+| `scripts/install.ps1` | 默认临时文件名中的版本号（可选） |
 
 > 如果后续发布新版本，同时更新版本号、文件名与 SHA-256，并同步本文件与 README 中的校验表。

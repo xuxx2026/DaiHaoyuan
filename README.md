@@ -16,14 +16,14 @@
 
 ### 方式一：直接下载 Release（推荐）
 
-1. 打开 [Releases](https://github.com/xuxx2026/daihaoyuan-desktop-pet/releases/latest)，下载 `daihaoyuan-pet-win-x64-v1.0.0.zip`
+1. 打开 [Releases](https://github.com/xuxx2026/DaiHaoyuan/releases/latest)，下载 `daihaoyuan-pet-win-x64-v1.0.0.zip`
 2. 右键压缩包 → 全部解压缩
 3. 双击解压目录中的 `启动桌宠.exe`，选择角色
 
 ### 方式二：一键脚本（PowerShell）
 
 ```powershell
-.\scripts\install.ps1 -Url "https://github.com/xuxx2026/daihaoyuan-desktop-pet/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip" -ExpectedSha256 "c9ff76a35b052ce44d0164206de99d35c0e7ed77a67f3de5540d2a7298c7e3a8"
+.\scripts\install.ps1 -Url "https://github.com/xuxx2026/DaiHaoyuan/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip" -ExpectedSha256 "c9ff76a35b052ce44d0164206de99d35c0e7ed77a67f3de5540d2a7298c7e3a8"
 ```
 
 脚本会下载压缩包、校验 SHA-256、解压到 `%LOCALAPPDATA%\DaihaoyuanDesktopPet`、创建桌面快捷方式并启动。
@@ -54,7 +54,7 @@ Get-FileHash .\daihaoyuan-pet-win-x64-v1.0.0.zip -Algorithm SHA256
 ## 目录结构
 
 ```text
-daihaoyuan-desktop-pet/
+DaiHaoyuan/
 ├── README.md
 ├── LICENSE                 # Shimeji-ee 上游 New BSD 许可
 ├── THIRD_PARTY_NOTICES.md  # 第三方组件与版权声明

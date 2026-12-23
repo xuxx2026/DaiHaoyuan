@@ -8,7 +8,7 @@
 
 ## 1. 创建仓库并推送源码
 
-网页端：GitHub → New repository → 名称建议 `daihaoyuan-desktop-pet` → 选 Public（或 Private）→ 勾选 Add a README 可跳过 → Create。
+网页端：GitHub → New repository → 仓库名 `DaiHaoyuan` → 选 Public（或 Private）→ 不勾选任何初始化文件 → Create。
 
 本地推送（在本目录执行，`xuxx2026` 换成你的 GitHub 用户名）：
 
@@ -17,7 +17,7 @@ git init
 git add .
 git commit -m "feat: 代号鸢桌宠便携版 v1.0.0"
 git branch -M main
-git remote add origin https://github.com/xuxx2026/daihaoyuan-desktop-pet.git
+git remote add origin https://github.com/xuxx2026/DaiHaoyuan.git
 git push -u origin main
 ```
 
@@ -56,5 +56,5 @@ git push
 
 ## 4. 验证
 
-- 浏览器打开 `https://github.com/xuxx2026/daihaoyuan-desktop-pet/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip`，确认能下载且 SHA-256 一致
+- 浏览器打开 `https://github.com/xuxx2026/DaiHaoyuan/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip`，确认能下载且 SHA-256 一致
 - 把 `docs/DOUBAO-INSTALL.md` 的指令正文发给豆包工作，验证完整安装链路

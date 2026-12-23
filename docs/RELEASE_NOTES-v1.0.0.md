@@ -19,7 +19,7 @@
 请在我的 Windows 10/11 x64 电脑上下载并安装「代号鸢桌宠 · 便携版」，按以下步骤执行，不要安装额外软件，不要修改系统环境变量：
 
 1. 下载安装包到 %TEMP%：
-   https://github.com/xuxx2026/daihaoyuan-desktop-pet/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip
+   https://github.com/xuxx2026/DaiHaoyuan/releases/download/v1.0.0/daihaoyuan-pet-win-x64-v1.0.0.zip
 
 2. 校验 SHA-256，必须等于：
    c9ff76a35b052ce44d0164206de99d35c0e7ed77a67f3de5540d2a7298c7e3a8
